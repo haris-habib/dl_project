@@ -1,0 +1,1 @@
+epoch,train_loss,val_loss,dice_WT,dice_TC,dice_ET,dice_mean,lr
